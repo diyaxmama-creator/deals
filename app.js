@@ -1,6 +1,6 @@
 // ===== ตั้งค่า: แก้แค่ 2 บรรทัดนี้ =====
 const SHOP_NAME = 'ร้านดีลคุ้ม';
-const SHEET_CSV_URL = ''; // วางลิงก์ CSV จาก Google Sheet (ไฟล์ > แชร์ > เผยแพร่ไปยังเว็บ) ระหว่าง ''
+const SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTnY0RJ0ELCxBd5SxdSokTuT-vYjrhnOjXP5rYIGfWY65FdCSIyKF9kn_-hPpG1KIygDXsm9f6TuhDe/pub?output=csv'; // วางลิงก์ CSV จาก Google Sheet (ไฟล์ > แชร์ > เผยแพร่ไปยังเว็บ) ระหว่าง ''
 // =====================================
 
 export function parseCSV(text) {
